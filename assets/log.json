@@ -1,12 +1,11 @@
 {
   "total": 3859,
-  "per_day": 10.4,
+  "per_day": 10.6,
   "best_day": "2026-11-20",
   "best_count": 189,
   "busiest": "thu",
   "quietest": "sun",
   "weeks": [
-    0,
     1,
     1,
     4,
@@ -58,6 +57,7 @@
     94,
     153,
     72,
-    323
+    323,
+    0
   ]
 }
